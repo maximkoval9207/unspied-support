@@ -25,7 +25,7 @@
   <div class="hero shell">
     <div class="eyebrow">Privacy Policy</div>
     <h1>Privacy stays yours.</h1>
-    <p class="lead">Effective date: September 21, 2026</p>
+    <p class="lead">Effective date: December 9, 2026</p>
   </div>
 
   <section class="shell">
@@ -50,7 +50,9 @@
         <li>Bluetooth manufacturer identifiers and service UUIDs;</li>
         <li>approximate Bluetooth signal strength (RSSI);</li>
         <li>supported GATT service and product-identity information during Deep Check;</li>
-        <li>supported local-network discovery information visible to your device.</li>
+        <li>supported local-network discovery information visible to your device;</li>
+        <li>local privacy-session history, place baselines, Known Devices preferences, and device-timeline summaries that you choose to keep in the app;</li>
+        <li>report notes that you enter and report photos that you explicitly select using the operating system's photo picker.</li>
       </ul>
 
       <h3>2. Data collection by Unspied</h3>
@@ -63,13 +65,22 @@
         We do not sell scan data, use scan data for advertising, or use scan
         data to track you across apps or websites.
       </p>
+      <p>
+        Evidence snapshots, fingerprint-contribution packages, privacy reports,
+        notes, and report photos are not uploaded automatically. If you choose a
+        Share action, the operating system presents its share interface and you
+        decide where the exported file is sent.
+      </p>
 
       <h3>3. Local storage</h3>
       <p>
         App preferences and product state may be stored locally on your device,
         including your selected language, onboarding state, Known Devices choices,
-        and Basic usage timestamps. Local app data may be removed when the app or
-        its local data is deleted.
+        Basic usage timestamps, completed privacy sessions, Tracker Watch history,
+        learned place baselines, local smart-alert cooldown state, report notes,
+        and report photos that you explicitly attach. Report photos are copied to
+        app-local storage for the report feature. Local app data can be cleared
+        from Unspied and may also be removed when the app or its local data is deleted.
       </p>
 
       <h3>4. Bluetooth, Nearby Devices, Wi-Fi, and Android location permissions</h3>
@@ -87,20 +98,34 @@
 
       <h3>5. Local network access</h3>
       <p>
-        When you start Deep Check, Unspied may inspect supported services
-        advertised on the same local network using discovery mechanisms made
-        available by the operating system. The resulting scan interpretation
-        remains local to the device.
+        When you start a guided Check this place session or Deep Check, Unspied
+        may inspect supported services advertised on the same local network using
+        discovery mechanisms made available by the operating system. On iOS this
+        can trigger Apple's Local Network permission prompt. Denying local-network
+        access does not prevent Bluetooth-only scanning; network evidence is simply
+        unavailable or reduced.
+      </p>
+      <p>
+        The resulting scan interpretation and local-network summary remain on the
+        device unless you explicitly export or share a report.
       </p>
 
-      <h3>6. No precise-location claim</h3>
+      <h3>6. Photos used in privacy reports</h3>
+      <p>
+        If you choose to attach photos to a privacy report, Unspied uses the
+        operating system's photo picker so you select the specific images to use.
+        The selected images are copied into app-local storage for the report.
+        Unspied does not upload those photos to an Unspied server.
+      </p>
+
+      <h3>7. No precise-location claim</h3>
       <p>
         Bluetooth signal strength is approximate and can be affected by walls,
         people, interference, device orientation, radio conditions, and other
         factors. Unspied does not present RSSI as an exact distance or direction.
       </p>
 
-      <h3>7. Device identification and recording state</h3>
+      <h3>8. Device identification and recording state</h3>
       <p>
         A Bluetooth company identifier, device name, wireless service, or other
         protocol clue does not necessarily identify an exact physical device or model.
@@ -110,7 +135,7 @@
         occurring. Recording state may remain unknown.
       </p>
 
-      <h3>8. Detection limitations</h3>
+      <h3>9. Detection limitations</h3>
       <p>
         Unspied does not guarantee detection of all cameras, microphones, smart
         glasses, trackers, recording devices, or other privacy-relevant devices.
@@ -119,12 +144,12 @@
         otherwise be invisible to the available scanning methods.
       </p>
 
-      <h3>9. Basic access and Unspied Pro</h3>
+      <h3>10. Basic access and Unspied Pro</h3>
       <p>Basic remains usable without a purchase and currently includes:</p>
       <ul>
         <li>3 starter Scan sessions, then 1 Scan per rolling 24 hours, up to 60 seconds per Scan;</li>
         <li>1 Finder session per rolling 24 hours, up to 2 minutes;</li>
-        <li>1 Privacy Mode session per rolling 24 hours, up to 10 minutes;</li>
+        <li>1 Privacy / Check this place session per rolling 24 hours, up to 10 minutes;</li>
         <li>1 Deep Check per rolling 48 hours;</li>
         <li>up to 2 Known Devices.</li>
       </ul>
@@ -133,7 +158,7 @@
         device details, evidence, and diagnostics.
       </p>
 
-      <h3>10. Payments and subscriptions</h3>
+      <h3>11. Payments and subscriptions</h3>
       <p>
         On iOS, Apple processes App Store subscription purchases. On Android,
         Google Play processes Google Play subscription purchases. Monthly and
@@ -141,7 +166,7 @@
         entitlement and differ by billing period and storefront price.
       </p>
       <p>
-        Unspied Pro 1.1.1 does not configure or advertise a free trial.
+        Unspied Pro 1.2.0 does not configure or advertise a free trial.
         Basic already provides free ongoing access with usage limits, so Pro
         is a direct paid upgrade. When you confirm Monthly or Yearly, the
         applicable storefront can charge the displayed standard price immediately.
@@ -157,7 +182,7 @@
         in the app.
       </p>
 
-      <h3>11. Third-party platform services</h3>
+      <h3>12. Third-party platform services</h3>
       <p>
         Distribution and billing through Apple App Store, TestFlight, and Google
         Play are subject to those platforms' own services and privacy practices.
@@ -165,20 +190,20 @@
         their applicable policies and is not controlled by Unspied.
       </p>
 
-      <h3>12. Children's privacy</h3>
+      <h3>13. Children's privacy</h3>
       <p>
         Unspied does not knowingly collect personal information from children
         through a Unspied account or backend service because the current app does
         not operate such services.
       </p>
 
-      <h3>13. Changes to this policy</h3>
+      <h3>14. Changes to this policy</h3>
       <p>
         This Privacy Policy may be updated if Unspied's functionality or data
         practices change. The current version will remain available at this URL.
       </p>
 
-      <h3>14. Contact</h3>
+      <h3>15. Contact</h3>
       <p>Questions about this Privacy Policy or Unspied can be sent to:</p>
       <p>
         <strong>Maksym Koval</strong><br>
